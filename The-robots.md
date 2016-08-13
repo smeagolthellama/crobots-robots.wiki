@@ -1,46 +1,43 @@
-# Crobots-robots: robots for crobots.
-##The robots:
+#  sniper.r:
 
-###  sniper.r:
-
-advantages:   
+##advantages:   
 Hides in a corner, so it is hard to find.
 Also means that it only has to scan 90 degrees.
 Moves to another corner if hurt.
 
-disadvantages:  
+##disadvantages:  
 If it is moving, it doesn't hurt anything.
 So if you follow it, and keep shooting at it, it won't hurt you.
 
-### rook.r:
+# rook.r:
 only moves and shoots up, down, left, and right.
 
-advantages:  
+##advantages:  
 Less to scan, more speed. Moves randomly.
 
-disadvantages:  
+##disadvantages:  
 Only moves and shoots up, down, left, and right. Avoid those lines, and it's easy prey.
 
-### Counter.r
+# Counter.r
 
 looks around and shoots stuff. only moves when hurt.
 
-Advantages:  
+##Advantages:  
 Accurate, keeps safe.
 
-Disadvantages:  
+##Disadvantages:  
 Targeting system is slow. Get it quick, and it's easy.
 
-### Rabbit.r:
+# Rabbit.r:
 
 runs around and is annoying.
 
-Advantages:   
+##Advantages:   
 Bumps into things.
   
-Disadvantages:  
+##Disadvantages:  
 does not use weapon.
 
-### Target.r:
+# Target.r:
 
-Does nothing. Forever. Hence the name.
+###Does nothing. Forever. Hence the name.
