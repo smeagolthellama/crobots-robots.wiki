@@ -1,3 +1,9 @@
+* [[sniper.r|The-robots#sniperr]]
+* [[rook.r|The-robots#rookr]]
+* [[counter.r|The-robots#counterr]]
+* [[rabbit.r|The-robots#rabbitr]]
+* [[target.r|The-robots#targetr]]
+
 #  sniper.r:
 
 ##advantages:   
