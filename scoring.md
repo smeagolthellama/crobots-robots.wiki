@@ -1,4 +1,9 @@
+
 #Because all the robots perform at different levels against different challenges, there are multiple scoring systems.
+
+* [[1|scoring#1]]
+* [[2|scoring#2]]
+
 ##1
 The first scoring system worked like this: I got the seven robots, and had them fight 1000 matches. then I counted the wins of each robot. The first line of numbers are the actual results. the second is the average.
 ##2
